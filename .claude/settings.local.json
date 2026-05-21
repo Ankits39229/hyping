@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:\\\\Users\\\\Ankit\\\\Desktop\\\\hyping-mini-demo *)",
+      "Bash(dir /S /B \"C:\\\\Users\\\\Ankit\\\\Desktop\\\\hyping-mini-demo\\\\*.plan.md\")",
+      "Bash(dir /S /B \"C:\\\\Users\\\\Ankit\\\\.claude\\\\*.plan.md\")",
+      "Bash(npx tsc *)",
+      "Bash(node *)",
+      "Bash(npx next *)",
+      "Bash(echo \"started, pid=$!\")",
+      "Bash(curl -s http://localhost:3007 -o /tmp/page.html)",
+      "Read(//tmp/**)",
+      "Bash(curl -s http://localhost:3007)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(npx playwright *)",
+      "Bash(tasklist)",
+      "Bash(findstr /i \"chrome\")",
+      "Bash(curl -s http://localhost:3000/_next/static/chunks/_e35ed29a._.css)",
+      "Bash(taskkill /F /IM node.exe /FI \"WINDOWTITLE eq playwright*\")",
+      "Bash(where msedge *)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft/Edge/Application/**)",
+      "Bash(curl -s 'http://localhost:3000/_next/static/chunks/app_globals_0jn8.0u.css')",
+      "Bash(sed -n '1,100p' /tmp/served.css)"
+    ]
+  }
+}
